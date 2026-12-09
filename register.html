@@ -1,1 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>活動報名</title>
 
+<style>
+body{
+    font-family:Arial,"Microsoft JhengHei";
+    background:#f2f5f9;
+    margin:0;
+}
+
+.container{
+    max-width:700px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px #ccc;
+}
+
+h1{
+    color:#0066cc;
+    text-align:center;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input,textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+.checkbox{
+    margin-top:10px;
+}
+
+button{
+    margin-top:25px;
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>基展隊員大會活動</h1>
+
+<p>目前名額：15 人</p>
+
+<form>
+
+<label>姓名</label>
+<input type="text">
+
+<label>手機</label>
+<input type="tel">
+
+<label>Email</label>
+<input type="email">
+
+<label>參加項目</label>
+
+<div class="checkbox">
+<input type="checkbox"> 上午課程
+</div>
+
+<div class="checkbox">
+<input type="checkbox"> 下午課程
+</div>
+
+<div class="checkbox">
+<input type="checkbox"> 晚宴
+</div>
+
+<label>備註</label>
+
+<textarea rows="4"></textarea>
+
+<button type="submit">
+送出報名
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
